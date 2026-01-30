@@ -1,0 +1,3 @@
+Fri Jan 30 03:15:18 PM IST 2026: Created 3 Linux users: cloudops, appuser, backupuser
+Fri Jan 30 03:22:56 PM IST 2026: Directory structure created
+Fri Jan 30 03:48:11 PM IST 2026: Ownership and permissions configured
